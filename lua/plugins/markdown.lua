@@ -115,7 +115,8 @@ return {
         enabled = true,
         preset = 'round',
         style = 'full',
-        cell = 'padded',
+        -- Shrink columns to their content to save horizontal space
+        cell = 'trimmed',
         padding = 1,
         min_width = 0,
         alignment_indicator = '━',
@@ -156,6 +157,11 @@ return {
         per_level = 2,
         skip_level = 1,
         skip_heading = true,
+      },
+      -- Wide tables must not wrap, or the rendered borders break:
+      -- no wrap while rendered (scroll with zl/zh), wrap again in insert mode.
+      win_options = {
+        wrap = { default = true, rendered = false },
       },
       -- Deprecated?
       --frontmatter = {

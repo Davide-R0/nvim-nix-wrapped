@@ -138,7 +138,7 @@ inputs:
           xdotool # FONDAMENTALE: serve a VimTeX per comunicare con Zathura
           resvg # rendering svg
           # PlantUML
-          plantuml-c4
+          plantuml # C4 is in its stdlib: `!include <C4/...>`
           #jre
           graphviz
           imv

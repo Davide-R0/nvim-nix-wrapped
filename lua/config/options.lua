@@ -77,6 +77,9 @@ set.termguicolors = true
 
 --Scrolling setting
 set.scrolloff = 10
+-- Smooth horizontal scrolling when wrap is off (e.g. wide markdown tables)
+set.sidescroll = 1
+set.sidescrolloff = 8
 vim.opt.signcolumn = "yes"
 
 -- Autoindentation
